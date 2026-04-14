@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "title": "Don Quixote",
+        "author": "Miguel de Cervantes",
+        "type": "Modern Novel / Satirical Fiction",
+        "year": 1605
+    },
+    {
+        "id": 2,
+        "title": "Essays of Montaigne",
+        "author": "Montaigne",
+        "type": "Essay",
+        "year": 1850
+    },
+    {
+        "id": 3,
+        "title": "A Tale of Two Cities",
+        "author": "Charles Dickens",
+        "type": "Historical Fiction",
+        "year": 1859
+    },
+    {
+        "id": 4,
+        "author": "J.R.R Tolkien",
+        "title": "The Lord of the Rings",
+        "type": "Epic Fantasy",
+        "year": 1954
+    },
+    {
+        "id": 5,
+        "title": "The Little Prince",
+        "author": "Antoine de Saint-Exup\u00e9ry",
+        "type": "Fable / Philosophical Fiction",
+        "year": 1943
+    },
+    {
+        "id": 6,
+        "title": "Essays of Montaigne",
+        "author": "Montaigne",
+        "type": "Essay",
+        "year": 1850
+    },
+    {
+        "id": 7,
+        "title": "Harry Potter and the Philosopher's Stone",
+        "author": "J.K.Rowling",
+        "type": "Fantasy",
+        "year": 1997
+    },
+    {
+        "id": 8,
+        "author": "Paulo Coelho",
+        "title": "The Alchemist",
+        "type": "Quest / Philosophical Fiction / Adventure",
+        "year": 1993
+    },
+    {
+        "id": 9,
+        "title": "1984",
+        "author": "George Orwell",
+        "type": "Dystopian Fiction / Political Satire",
+        "year": 1949
+    }
+]

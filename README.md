@@ -56,6 +56,14 @@ POST	/books	   	Create a new book
 PUT	/books/{id}	Update a book
 DELETE	/books/{id}	Delete a book
 
+🌎 Live Demo
+API is deployed and accessible at:
+https://book-api-mini.onrender.com/docs
+
+Example endpoints:
+- GET /items
+- POST /items
+
 🧠 What I Practiced
 - FastAPI endpoint design
 - Request & response schemas
